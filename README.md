@@ -4,9 +4,6 @@
 
 # 🌊 OpenAUV: Derinliklerin Mimarları
 
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 ### *Otonom Sualtı Robotik Sistemleri İçin Gelişmiş Mühendislik Ekosistemi*
 
 [![Lisans: MIT](https://img.shields.io/badge/Lisans-MIT-E91E63.svg?style=for-the-badge&logo=mit-license&logoColor=white)](https://opensource.org/licenses/MIT)
